@@ -1,21 +1,68 @@
-# 💫 Hi 👋, I'm **Shridhar**
 
-**A passionate Full Stack Developer | Software Developer | Electronics & Communication Engineering Student from India 🇮🇳**
+# 👋 Hi, I'm Shridhar
 
-📧 **Email Me 👉:**shreeshridhar79@gmail.com** for collaborations, freelance projects, internships, or tech discussions. 😊
+### Aspiring Data Engineer | Software Developer | Final-Year ECE Student 🇮🇳
 
-* 🔭 **I'm currently working on:** AI-Powered Smart Notice Board Management System & MERN Stack Projects
-* 🌱 **I'm currently learning:** Data Structures & Algorithms, System Design, Next.js, TypeScript, and DevOps
-* 👯 **I'm looking to collaborate on:** Open Source Projects, MERN Stack Applications, and AI-based Web Solutions
-* 🤔 **I'm looking for help with:** Advanced System Design, Cloud Deployment, and Scalable Backend Development
-* 💬 **Ask me about:** Java, JavaScript, React.js, Node.js, Express.js, MongoDB, MySQL, Git, REST APIs, and Full Stack Development
-* 📫 **How to reach me:**shreeshridhar79@gmail.com**
-* 😄 **Pronouns:** He/Him
-* ⚡ **Fun fact:** I love building real-world software solutions and continuously learning new technologies. 🚀
+I'm a final-year Electronics and Communication Engineering student passionate about **Data Engineering, Software Development, and AI-powered solutions**. I enjoy building practical applications, designing data pipelines, and solving real-world problems through technology.
 
-## 🚀 My Tech Journey
+📧 **Email:** [shreeshridhar78@gmail.com](mailto:shreeshridhar78@gmail.com)  
+🔗 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/shridhar-/)  
+💻 **GitHub:** [shridhar9141](https://github.com/shridhar9141)
 
-I'm a final-year Electronics & Communication Engineering student with a strong passion for Software Development and Full Stack Web Development. I enjoy solving real-world problems by building scalable web applications and continuously improving my programming skills.
+---
+
+## 🚀 About Me
+
+- 🔭 Working on data engineering and full-stack development projects.
+- 🌱 Learning Data Engineering, SQL, Python, Cloud Technologies, and System Design.
+- 💡 Interested in building scalable data pipelines, backend systems, and AI-powered applications.
+- 👯 Open to collaborating on open-source projects and meaningful software solutions.
+- 🏆 Secured **1st place in a 24-hour Hackathon** among 35+ teams.
+- 📄 Published a research paper on an **AI-Powered Smart Notice Board Management System** in IRJMETS (October 2026).
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming:** Python, SQL, Java, JavaScript
+
+**Data Engineering:** ETL Pipelines, Pandas, Data Cleaning, Data Validation
+
+**Databases:** PostgreSQL, SQL Server, MongoDB
+
+**Backend & Frontend:** FastAPI, React.js, REST APIs
+
+**AI & Machine Learning:** Scikit-learn, NLP, Hugging Face, Machine Learning
+
+**Tools & Platforms:** Git, GitHub, Docker, VS Code
+
+---
+
+## 📌 Featured Projects
+
+- **E-Commerce Data Engineering Platform** – Building an ETL pipeline and PostgreSQL data warehouse using Python, Pandas, and SQL.
+- **Automated Sales Data Processing** – Developed a Python-based ETL pipeline for data cleaning, validation, and SQL Server integration.
+- **Phantix – Fake Social Media Profile Detection** – Developed an AI-powered application for detecting suspicious social media profiles.
+
+---
+
+## 🏆 Achievements
+
+- Published a research paper in IRJMETS.
+- 1st Place – 24-Hour Hackathon among 35+ teams.
+- 2nd Place – Cluster-Level Technical Quiz among 500+ participants.
+- Solved 200+ coding problems on GeeksforGeeks and LeetCode.
+
+---
+
+## 🎯 Career Interests
+
+Data Engineering | Software Engineering | Backend Development | AI & Machine Learning
+
+---
+
+⭐ *Always learning, building, and improving.*
+
 
 ## 🔗 Connect With Me
 
