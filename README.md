@@ -1,9 +1,9 @@
 
 # 👋 Hi, I'm Shridhar
 
-### Aspiring Data Engineer | Software Developer | Final-Year ECE Student 🇮🇳
+###  Software Developer | Final-Year ECE Student 🇮🇳
 
-I'm a final-year Electronics and Communication Engineering student passionate about **Data Engineering, Software Development, and AI-powered solutions**. I enjoy building practical applications, designing data pipelines, and solving real-world problems through technology.
+I'm a final-year Electronics and Communication Engineering student passionate about ** Software Development, and AI-powered solutions**. I enjoy building practical applications, designing data pipelines, and solving real-world problems through technology.
 
 📧 **Email:** [shreeshridhar78@gmail.com](mailto:shreeshridhar78@gmail.com)  
 🔗 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/shridhar-/)  
